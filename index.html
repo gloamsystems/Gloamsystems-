@@ -1,50 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gloam Systems | Freight Factoring & Contract Integrity</title>
-    <style>
-        :root {
-            --bg-deep: #0a080f;
-            --bg-card: #14101f;
-            --accent-gold: #d4af37;
-            --text-main: #f3f0ff;
-            --text-muted: #a39bb5;
-            --border-subtle: #2a223f;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-        body { background-color: var(--bg-deep); color: var(--text-main); line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        header { width: 100%; background: var(--bg-card); border-bottom: 1px solid var(--border-subtle); padding: 1.5rem 2rem; display: flex; justify-content: center; }
-        .logo-container img { max-height: 50px; width: auto; display: block; }
-        .hero-banner { width: 100%; max-height: 350px; overflow: hidden; border-bottom: 1px solid var(--border-subtle); }
-        .hero-banner img { width: 100%; height: auto; object-fit: cover; display: block; }
-        main { flex: 1; max-width: 800px; margin: 0 auto; padding: 5rem 2rem; text-align: center; width: 100%; }
-        h1 { font-size: 2.5rem; font-weight: 400; margin-bottom: 1.5rem; letter-spacing: 0.05em; }
-        p { color: var(--text-muted); font-size: 1.15rem; margin-bottom: 2.5rem; }
-        .badge { display: inline-block; background: var(--bg-card); border: 1px solid var(--accent-gold); color: var(--accent-gold); padding: 0.5rem 1rem; border-radius: 4px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 2rem; }
-        footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font-size: 0.85rem; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="description" content="Practical tools for everyday life and business. Meet Gloam Route, our first product, currently in development.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gloam Systems — Simply useful.">
+  <meta property="og:description" content="Practical tools for everyday life and business. Meet Gloam Route, our first product, currently in development.">
+  <meta property="og:url" content="https://gloamsystems.com/">
+  <link rel="canonical" href="https://gloamsystems.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/energized-g-small.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <title>Gloam Systems — Simply useful.</title>
 </head>
 <body>
-    <header>
-        <div class="logo-container">
-            <img src="logo.png" alt="Gloam Systems Logo">
-        </div>
-    </header>
-
-    <div class="hero-banner">
-        <img src="banner.png" alt="Gloam Systems Banner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="shell header-inner">
+  <a class="brand" href="index.html" aria-label="Gloam Systems home">
+    <img src="assets/brand/energized-g-glow.svg" width="48" height="48" alt="">
+    <span><strong>GLOAM</strong> SYSTEMS</span>
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="index.html" aria-current="page">Home</a><a href="route/index.html">Route</a>
+  </nav>
+</div></header>
+<main class="shell" id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <h1 id="hero-title">Simply <span class="accent">useful.</span></h1>
+    <p class="lead">Practical tools for everyday life and business.</p>
+    <p class="muted">We build focused software with a simple purpose: make everyday tasks easier without adding unnecessary complexity.</p>
+  </div>
+  <div class="hero-visual"><img src="assets/brand/energized-g-glow.svg" width="320" height="320" alt=""></div>
+</section>
+<section class="products" aria-labelledby="products-title">
+  <h2 id="products-title">Our first product</h2>
+  <article class="product-card">
+    <img class="product-icon" src="assets/brand/gloam-route-square.svg" width="108" height="108" alt="">
+    <div>
+      <p class="status"><span class="status-dot"></span>In development · Android</p>
+      <h3>Gloam <span class="muted-name">Route</span></h3>
+      <p class="muted">Route planning, energy estimates and navigation in one focused application.</p>
     </div>
-
-    <main>
-        <div class="badge">System Preview & Development</div>
-        <h1>Automated Factoring & Contract Integrity for Trucking Bookkeepers</h1>
-        <p>Gloam Systems is currently architecting a zero-labor, self-service engine designed to parse rate confirmations, flag hidden factoring fees, and audit ledger integrity automatically. Public access is currently paused during platform development.</p>
-    </main>
-
-    <footer>
-        &copy; 2026 Gloam Systems. All rights reserved.
-    </footer>
+    <a class="action" href="route/index.html">Explore Route <span aria-hidden="true">→</span></a>
+  </article>
+</section>
+</main>
+<footer><div class="shell footer-inner"><span>© 2027 Gloam Systems</span><span>Simply useful.</span></div></footer>
 </body>
 </html>
