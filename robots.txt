@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gloamsystems.com/sitemap.xml

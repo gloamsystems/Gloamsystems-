@@ -1,0 +1,19 @@
+{
+  "status": "provisional",
+  "approved_direction": "Deep slate, electric turquoise, frost white, Roboto, restrained glow",
+  "colors": {
+    "background": "#0F172A",
+    "surface": "#1E293B",
+    "border": "#334155",
+    "primary": "#2DD4BF",
+    "glow": "#22E8DF",
+    "textPrimary": "#F1F5F9",
+    "textSecondary": "#94A3B8",
+    "caution": "#FBBF24",
+    "problem": "#F87171"
+  },
+  "fontFamily": "Roboto",
+  "functionalIconGrid": 24,
+  "functionalIconStroke": 1.8,
+  "functionalIconStatus": "candidate, not final"
+}
